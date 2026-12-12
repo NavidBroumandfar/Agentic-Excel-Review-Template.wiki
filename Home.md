@@ -1,8 +1,11 @@
 # Agentic Excel Review Template
 
-<img align="right" width="205" src="https://raw.githubusercontent.com/wiki/NavidBroumandfar/Agentic-Excel-Review-Template/images/guide.png" alt="A highlighted spreadsheet row, a parcel and a clock.">
-
 **A replacement is scheduled. Should the service ticket be closed?**
+
+<picture>
+  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/NavidBroumandfar/Agentic-Excel-Review-Template/bafb9686621f9e1cfee9b63874d643d8d3a24b00/docs/visuals/workflow-mobile.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/NavidBroumandfar/Agentic-Excel-Review-Template/bafb9686621f9e1cfee9b63874d643d8d3a24b00/docs/visuals/workflow.svg" alt="The read step preserves the input. The offline demo produces a CSV, while workbook writes use a separate backup path.">
+</picture>
 
 The [sample workbook generator](https://github.com/NavidBroumandfar/Agentic-Excel-Review-Template/blob/main/scripts/create_sample_workbook.py) creates five fictional records. Look at record 2. A customer received the wrong item and a replacement is scheduled for next week. The record is still open. Closing it would imply more than the comment establishes.
 
