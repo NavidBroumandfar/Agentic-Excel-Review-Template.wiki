@@ -1,5 +1,7 @@
 # Agentic Excel Review Template
 
+<img align="right" width="205" src="https://raw.githubusercontent.com/wiki/NavidBroumandfar/Agentic-Excel-Review-Template/images/guide.png" alt="A highlighted spreadsheet row, a parcel and a clock.">
+
 **A replacement is scheduled. Should the service ticket be closed?**
 
 The [sample workbook generator](https://github.com/NavidBroumandfar/Agentic-Excel-Review-Template/blob/main/scripts/create_sample_workbook.py) creates five fictional records. Look at record 2. A customer received the wrong item and a replacement is scheduled for next week. The record is still open. Closing it would imply more than the comment establishes.
